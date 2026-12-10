@@ -5,6 +5,19 @@
 
 import random
 
+def determinar_resultado(jugador, computadora):
+    """Devuelve el resultado de la ronda desde el punto de vista del jugador."""
+    if jugador == computadora:
+        return "empate"
+
+    if (
+        (jugador == "1" and computadora == "3")
+        or (jugador == "2" and computadora == "1")
+        or (jugador == "3" and computadora == "2")
+    ):
+        return "victoria"
+
+    return "derrota"
 
 # 2. INICIALIZACIÓN DE VARIABLES
 
@@ -44,16 +57,15 @@ while continuar == "s":
         print("Computadora:", opciones[computadora])
 
         # Comparar las elecciones y actualizar los contadores
-        if jugador == computadora:
+                # Determinar el resultado de la ronda y actualizar el marcador
+        resultado = determinar_resultado(jugador, computadora)
+
+        if resultado == "empate":
             print("¡Empate!")
             empates += 1
-
-        elif (jugador == "1" and computadora == "3") or \
-             (jugador == "2" and computadora == "1") or \
-             (jugador == "3" and computadora == "2"):
+        elif resultado == "victoria":
             print("¡Ganaste!")
             puntos_jugador += 1
-
         else:
             print("¡La computadora gana!")
             puntos_computadora += 1
@@ -68,6 +80,7 @@ while continuar == "s":
 
     else:
         print("Opción incorrecta.")
+        continue
 
     # 5. VALIDACIÓN DE LA CONTINUIDAD DEL JUEGO
 
