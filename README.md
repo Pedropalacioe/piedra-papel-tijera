@@ -1,76 +1,36 @@
+# Piedra, papel o tijera en Python
 
-# Piedra, Papel o Tijera
+Proyecto integrador de **Lógica de Programación** de la Universidad Internacional del Ecuador (UIDE).
 
-## Descripción del proyecto
+**Tema del proyecto:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas.
 
-Trabajo Autónomo de Lógica de Programación que consiste
-en la creación de un juego de Piedra, Papel o Tijera,
-en el cual el usuario se enfrenta a la computadora.
+**Integrante:** Pedro Palacio  
+**Fecha de elaboración:** 9 de diciembre de 2026
 
-## Objetivo
+## Objetivo del sistema
 
-Desarrollar un programa interactivo utilizando Python,
-aplicando estructuras condicionales, estructuras
-repetitivas, operadores lógicos y validación de datos.
+Permitir que una persona juegue piedra, papel o tijera contra la computadora desde la consola y consulte su marcador después de cada ronda. El proyecto muestra cómo las reglas de un juego tradicional se pueden expresar mediante decisiones, bucles y funciones en Python.
 
-## Tecnologías utilizadas
+## Funcionalidades
 
-- Python
-- Visual Studio Code
-- GitHub
+- Recibe la jugada del usuario y selecciona al azar la jugada de la computadora.
+- Muestra ambas jugadas y determina si el jugador gana, pierde o empata.
+- Lleva la cuenta de las victorias del jugador, las victorias de la computadora y los empates durante la partida.
+- Permite corregir entradas inválidas y jugar varias rondas.
+- Al salir, muestra el total de rondas válidas, el marcador final y el ganador general o el empate.
 
-## Funcionalidades implementadas
+## Cómo jugar
 
-- Menú de opciones.
-- Ingreso de la elección del jugador.
-- Validación de datos.
-- Selección aleatoria de la computadora.
-- Determinación del ganador de cada partida.
-- Repetición de partidas mediante bucles.
-- Validación de la continuidad del juego.
-- Sistema de puntuación acumulativa.
-- Contador de victorias y empates.
-- Presentación de resultados finales.
-- Determinación del ganador general.
+Con Python 3 instalado, abre una terminal en la carpeta que contiene `main.py` y ejecuta:
 
-## Conceptos de programación aplicados
-
-- Variables y tipos de datos.
-- Estructuras condicionales: if, elif y else.
-- Estructuras repetitivas: while.
-- Bucles anidados.
-- Operadores lógicos y de comparación.
-- Operadores de asignación.
-- Listas y diccionarios.
-- Módulo random.
-- Comentarios y organización del código.
-
-## Estructura del proyecto
-
-- main.py: código principal del programa.
-- diagramas/: diagramas de diseño del sistema.
-- README.md: documentación del proyecto.
-
-## Instrucciones de ejecución
-
-Ejecutar el siguiente comando desde la terminal:
-
+```bash
 python main.py
+```
 
-## Pruebas de funcionamiento
+1. Escribe `1` para piedra, `2` para papel o `3` para tijera y pulsa Enter.
+2. Revisa la jugada de la computadora, el resultado de la ronda y el marcador.
+3. Escribe `s` para jugar otra ronda o `n` para ver el resumen final y salir.
 
-Se realizaron pruebas de validación de datos,
-repetición de partidas, acumulación de puntuaciones,
-reglas del juego y presentación de resultados finales.
+## Lógica y pruebas
 
-## Estado del proyecto
-
-Actualmente, el programa cuenta con las funcionalidades
-principales implementadas y verificadas.
-
-
-## Próximas funcionalidades
-
-- Sistema de puntuación.
-- Posibilidad de repetir partidas.
-- Mejoras en la interacción con el usuario.
+La función `determinar_resultado(jugador, computadora)` recibe ambas elecciones y devuelve `victoria`, `derrota` o `empate` desde la perspectiva del jugador. Se probaron las nueve combinaciones posibles, la acumulación del marcador y la recuperación ante entradas inválidas al elegir una jugada o decidir si continuar.
