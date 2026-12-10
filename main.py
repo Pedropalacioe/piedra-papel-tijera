@@ -1,5 +1,5 @@
 # JUEGO: PIEDRA, PAPEL O TIJERA
-# Trabajo Autónomo 2
+# Proyecto integrador de Lógica de Programación
 
 # 1. IMPORTACIÓN DE MÓDULOS
 
